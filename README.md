@@ -53,7 +53,7 @@ project-folder/
 1. Clone the repository:
 
 ```bash
-git clone <your-repository-link>
+git clone [<your-repository-link>](https://github.com/IamDipo/Decodelab-p2)
 ```
 
 2. Open the project folder
